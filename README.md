@@ -1,6 +1,6 @@
 ### Hi, I'm Alessio! 👋
 
-- 👨🏻‍💻 I'm an iOS Developer who's been building for Apple platforms since 2020, first through prototypes and personal projects, then open source. I'm particularly interested in on-device AI, Human-AI interfaces, and shipping amazing products.
+- 👨🏻‍💻 I'm an iOS Developer who's been building for Apple platforms since 2020 and loves turning ideas into products. I care about building things that are simple, thoughtful, and genuinely great to use. Currently interested about on-device AI and how it can contribute to apps behind the scenes.
 - 🥇 In 2025 I was recognized by Apple as a Swift Student Challenge Winner!
 - 🎨 When I'm not coding, I like to take photos, admire the starry sky, travel the world, and write about films, books, and whatever else occupies my head.
 - 📧 Say hello here: [alessiorubicini16@icloud.com](mailto:alessiorubicini16@icloud.com).
