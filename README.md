@@ -1,6 +1,6 @@
 ### Hi, I'm Alessio! 👋
 
-- 👨🏻‍💻 I'm an iOS Developer who's been building for Apple platforms since 2020 and loves turning ideas into products. I care about building things that are simple, thoughtful, and genuinely great to use. Currently interested about on-device AI and how it can contribute to apps behind the scenes.
+- 👨🏻‍💻 I'm an iOS Developer based in Switzerland, currently helping people travel better at HolidayCheck. I enjoy building simple, useful products that people love to use.
 - 🥇 In 2025 I was recognized by Apple as a Swift Student Challenge Winner!
 - 🎨 When I'm not coding, I like to read a lot of books, take photos, travel the world, and admire the starry sky.
 - 📧 Say hello here: [alessiorubicini16@icloud.com](mailto:alessiorubicini16@icloud.com).
