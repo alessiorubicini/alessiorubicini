@@ -1,6 +1,6 @@
 ### Hi, I'm Alessio! 👋
 
-- 👨🏻‍💻 I'm an iOS Software Engineer based in Switzerland, currently building travel experiences at HolidayCheck. I won Apple's Swift Student Challenge in 2025, and I enjoy creating beautiful, useful apps that make people's lives a little easier.
+- 👨🏻‍💻 I'm an iOS Software Engineer based in Switzerland, currently building travel experiences at HolidayCheck. I enjoy creating beautiful, useful apps that make people's lives a little easier.
 - 🥇 In 2025 I was recognized by Apple as a Swift Student Challenge Winner!
 - 🎨 When I'm not coding, I like to read a lot of books, take photos, travel the world, and admire the starry sky.
 - 📧 Say hello here: [alessiorubicini16@icloud.com](mailto:alessiorubicini16@icloud.com).
